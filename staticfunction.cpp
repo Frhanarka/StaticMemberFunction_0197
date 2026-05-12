@@ -54,3 +54,8 @@ int main()
     mhs3.printall();
     mhs4.printall();
     
+    cout << "akses dari luar object = " << mahasiswa::getNim() << endl;
+    system("pause");
+
+    return 0;
+}
