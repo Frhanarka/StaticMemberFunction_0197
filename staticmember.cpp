@@ -16,3 +16,21 @@ class mahasiswa
         setID();
     }
 };
+
+int mahasiswa::nim = 10;
+
+void mahasiswa::setID()
+{
+    id = ++nim;
+};
+
+int main()
+{
+    mahasiswa mhs1("lia kurnia");
+    mahasiswa mhs2("asroni");
+    mahasiswa mhs3("andi kurniawan");
+    mahasiswa mhs4("jokowi");
+
+    
+
+}
