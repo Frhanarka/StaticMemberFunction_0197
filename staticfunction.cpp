@@ -49,4 +49,8 @@ int main()
     mahasiswa mhs3("andi janu");
     mahasiswa mhs4("joko wahono");
 
-   
+    mhs1.printall();
+    mhs2.printall();    
+    mhs3.printall();
+    mhs4.printall();
+    
