@@ -38,12 +38,13 @@ int main()
     mahasiswa mhs3("andi kurniawan");
     mahasiswa mhs4("jokowi");
 
-
-
+    
     mhs1.printall();
     mhs2.printall();
     mhs3.printall();
     mhs4.printall();
 
     return 0;
+
+
 }
