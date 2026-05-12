@@ -19,4 +19,16 @@ class mahasiswa
 
     static int getNim() {
         return nim;
-    
+    }
+
+    mahasiswa( string pnama) : nama(pnama) {
+        setID();
+    };
+};
+
+int mahasiswa::nim = 0;
+
+void mahasiswa::setID()
+{
+    id = ++nim;
+};
