@@ -24,6 +24,13 @@ void mahasiswa::setID()
     id = ++nim;
 };
 
+void mahasiswa::printall()
+{
+    cout << "ID: " << id << endl;
+    cout << "Nama: " << nama << endl;
+    cout << endl;
+}
+
 int main()
 {
     mahasiswa mhs1("lia kurnia");
@@ -31,6 +38,12 @@ int main()
     mahasiswa mhs3("andi kurniawan");
     mahasiswa mhs4("jokowi");
 
-    
 
+
+    mhs1.printall();
+    mhs2.printall();
+    mhs3.printall();
+    mhs4.printall();
+
+    return 0;
 }
