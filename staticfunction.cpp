@@ -31,4 +31,11 @@ int mahasiswa::nim = 0;
 void mahasiswa::setID()
 {
     id = ++nim;
-};
+}
+
+void mahasiswa::printall()
+{
+    cout << "ID: " << id << endl;
+    cout << "Nama: " << nama << endl;
+    cout << endl;
+}
