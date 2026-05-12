@@ -5,7 +5,18 @@ using namespace std;
 class mahasiswa
 {
     private:
-    static int nim;
+        static int nim;
     public:
-    int id;
-    string nama;
+        int id;
+        string nama;
+
+        void setID();
+        void printall();
+
+        static void setNim(int pnim) {
+        nim = pnim;
+    };
+
+    static int getNim() {
+        return nim;
+    
