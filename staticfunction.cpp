@@ -39,3 +39,14 @@ void mahasiswa::printall()
     cout << "Nama: " << nama << endl;
     cout << endl;
 }
+
+int main()
+{
+    mahasiswa mhs1("sri dadi");
+    mahasiswa mhs2("budi jatmiko");
+    // memberi nilai pada setnim
+    mahasiswa::setNim(9);
+    mahasiswa mhs3("andi janu");
+    mahasiswa mhs4("joko wahono");
+
+   
